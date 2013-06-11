@@ -1,1 +1,1 @@
-Welcome to the django_documentation wiki!
+* [Как помочь с переводом?](Как-помочь-с-переводом%3F)
